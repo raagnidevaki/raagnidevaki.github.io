@@ -6,8 +6,12 @@ Hi!
 
 ### Project 1
 Skills used: blah
+
 Summary: blah blah
+
 Image: **insert**
+
 Code: **insert**
+
 Learnings + Conclusion: blah blah
 
