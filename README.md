@@ -15,7 +15,7 @@ Code: **insert**
 
 Learnings + Conclusion: blah blah
 
-Project ideas to insert
+### **Project ideas to insert**
 
 redone ece 13 projects
 
