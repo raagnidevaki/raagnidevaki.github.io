@@ -15,3 +15,21 @@ Code: **insert**
 
 Learnings + Conclusion: blah blah
 
+Project ideas to insert
+
+redone ece 13 projects
+
+new Arduino projects
+
+FS boards
+
+BananaBots glasses work
+
+3501 electrical board
+
+cse 100 labs
+
+ece 121 labs
+
+ece 167 labs 
+
