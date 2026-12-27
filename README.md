@@ -17,19 +17,19 @@ Learnings + Conclusion: blah blah
 
 ### **Project ideas to insert**
 
-redone ece 13 projects
+* redone ece 13 projects
 
-new Arduino projects
+* new Arduino projects
 
-FS boards
+* FS boards
 
-BananaBots glasses work
+* BananaBots glasses work
 
-3501 electrical board
+* 3501 electrical board
 
-cse 100 labs
+* cse 100 labs
 
-ece 121 labs
+* ece 121 labs
 
-ece 167 labs 
+* ece 167 labs 
 
